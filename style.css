@@ -1,0 +1,355 @@
+/* Reset */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+/* Body */
+
+body{
+
+    margin: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height: 100vh;
+
+    background-color: black;
+
+    font-family: Arial, sans-serif;
+}
+
+
+
+/* Calculator */
+
+.calculator{
+
+    width: 380px;
+
+    height: 95vh;
+
+    background-color: black;
+
+    border-radius: 40px;
+
+    padding: 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    box-shadow: 0 0 20px rgba(255,255,255,0.1);
+
+    overflow: hidden;
+
+    position: relative;
+
+    margin: auto;
+}
+.calculator.active .buttons button{
+
+    width: 60px;
+
+    height: 60px;
+
+    font-size: 15px;
+}
+
+
+
+/* Top Buttons */
+
+.top-buttons{
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    margin-bottom: 15px;
+
+    position: relative;
+
+    z-index: 100;
+}
+
+
+
+/* Small Top Buttons */
+
+.top-btn{
+
+    width: 40px;
+
+    height: 40px;
+
+    border-radius: 50%;
+
+    border: none;
+
+    background-color: #444;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    transition: 0.2s;
+}
+
+
+
+.top-btn:hover{
+
+    opacity: 0.8;
+}
+
+
+
+/* Display */
+
+#display{
+
+    width: 100%;
+
+    height: 100px;
+
+    background-color: black;
+
+    border: none;
+
+    color: white;
+
+    font-size: 55px;
+
+    text-align: right;
+
+    margin-bottom: 20px;
+
+    padding-right: 10px;
+
+    outline: none;
+}
+
+
+
+/* Panel Area */
+
+.panel-area{
+
+    height: 220px;
+
+    margin-bottom: 20px;
+
+    overflow-y: auto;
+}
+
+
+
+/* Panels */
+
+.scientific{
+    display: none;
+
+    grid-template-columns: repeat(4,1fr);
+
+    gap: 10px;
+
+    background-color: #222;
+
+    padding: 15px;
+
+    border-radius: 20px;
+
+    color: white;
+
+}
+
+
+
+.history-panel,
+.converter-panel{
+
+    display: none;
+
+    background-color: #222;
+
+    padding: 15px;
+
+    border-radius: 20px;
+
+    color: white;
+}
+
+
+
+
+/* Scientific Panel */
+
+.scientific{
+
+    grid-template-columns: repeat(4,1fr);
+
+    gap: 10px;
+}
+
+
+
+/* Scientific Buttons */
+
+.scientific button{
+
+    width: 55px;
+
+    height: 55px;
+
+    font-size: 15px;
+}
+
+
+
+/* History */
+
+#historyList{
+
+    list-style: none;
+
+    margin-top: 10px;
+}
+
+
+
+#historyList li{
+
+    padding: 10px;
+
+    border-bottom: 1px solid #555;
+}
+
+
+
+/* Converter */
+
+.converter-panel input{
+
+    width: 100%;
+
+    padding: 10px;
+
+    margin: 10px 0;
+
+    border-radius: 10px;
+
+    border: none;
+
+    outline: none;
+}
+
+.converter-panel button{
+    width: 20px;
+    height: 20px;
+    
+}
+
+
+
+/* Buttons Grid */
+
+.buttons{
+
+    margin-top: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4,1fr);
+
+    gap: 12px;
+}
+
+
+
+/* All Buttons */
+
+button{
+
+    width: 75px;
+
+    height: 75px;
+
+    border-radius: 50%;
+
+    border: none;
+
+    font-size: 24px;
+
+    background-color: #333;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+
+/* Hover */
+
+button:hover{
+
+    opacity: 0.8;
+}
+
+
+
+/* Orange Buttons */
+
+.orange{
+
+    background-color: orange;
+}
+
+
+
+/* Gray Buttons */
+
+.gray{
+
+    background-color: #a5a5a5;
+
+    color: black;
+}
+
+
+
+/* Zero Button */
+
+
+
+
+/* Scrollbar */
+
+.panel-area::-webkit-scrollbar{
+
+    width: 5px;
+}
+
+
+
+.panel-area::-webkit-scrollbar-thumb{
+
+    background-color: #555;
+
+    border-radius: 10px;
+}

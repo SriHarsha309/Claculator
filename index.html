@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sci-Cal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="top-buttons">
+            <button class="top-btn" onclick="toggleScientific()">fx</button>
+            <button class="top-btn" onclick="toggleHistory()">🕘</button>
+            <button class="top-btn" onclick="toggleConverter()">⇄</button>
+        </div>
+
+        <input type="text" id="display" readonly>
+
+        <div class="scientific" id ="scientificPanel">
+            <button onclick="appendValue('Math.sin(')">sin</button>
+            <button onclick="appendValue('Math.cos(')">cos</button>
+            <button onclick="appendValue('Math.tan(')">tan</button>
+            <button onclick="appendValue('Math.sqrt(')">√</button>
+            <button onclick="appendValue('Math.log(')">log</button>
+            <button onclick="appendValue('Math.PI')">π</button>
+            <button onclick="appendValue('(')">(</button>
+            <button onclick="appendValue(')')">)</button>
+        </div>
+
+        <div class="history-panel" id="historyPanel">
+            <h3>History</h3> 
+            <ul id="historyList"></ul>
+        </div>
+
+        <div class="converter-panel" id = "converterPanel">
+            <h3>CM to Meter</h3>
+            <input type="number" id="cmInput"placeholder="Enter CM">
+            <button onclick="convertToMeter()">
+                C
+            </button>
+            <p id="convertResult"></p>
+        </div>
+
+        <div class="buttons">
+
+            <button class="gray" onclick="clearDisplay()">AC</button>
+
+           
+
+            <button class="gray" onclick="appendValue('%')">%</button>
+            <button class="gray" onclick="deleteLast()">DEL</button>
+            <button class="orange" onclick="appendValue('/')">÷</button>
+            
+
+            <button onclick="appendValue('7')">7</button>
+
+            <button onclick="appendValue('8')">8</button>
+
+            <button onclick="appendValue('9')">9</button>
+
+            <button class="orange" onclick="appendValue('*')">×</button>
+
+
+            <button onclick="appendValue('4')">4</button>
+
+            <button onclick="appendValue('5')">5</button>
+
+            <button onclick="appendValue('6')">6</button>
+
+            <button class="orange" onclick="appendValue('-')">−</button>
+
+
+            <button onclick="appendValue('1')">1</button>
+
+            <button onclick="appendValue('2')">2</button>
+
+            <button onclick="appendValue('3')">3</button>
+
+            <button class="orange" onclick="appendValue('+')">+</button>
+
+
+            <!-- Wide zero button -->
+            <button class="gray" onclick="toggleSign()">+/-</button>
+            <button class="zero" onclick="appendValue('0')">0</button>
+
+            <button onclick="appendValue('.')">.</button>
+
+            <button class="orange" onclick="calculate()">=</button>
+
+        </div>
+
+
+
+    </div>
+    <script src="app.js"></script>
+    
+</body>
+</html>
